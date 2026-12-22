@@ -91,11 +91,11 @@ use it, please cite:
 
 ```bibtex
 @article{siepel_maps_2026,
-  title   = {TODO: paper title once published},
-  author  = {Siepel, Martijn},
-  journal = {TODO: venue},
+  title   = {Reconstructing and evaluating antibiotic treatment episodes for antimicrobial stewardship using the MAPS-toolkit},
+  author  = {Siepel, Martijn and Sigaloff, Kim and Schut, Martijn and Prins, Jan and Schade, Rogier},
+  journal = {BMC Medical Informatics and Decision Making},
   year    = {2026},
-  doi     = {TODO: DOI once published}
+  doi     = {10.1186/s12911-026-04079-8}
 }
 ```
 
